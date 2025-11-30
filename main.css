@@ -1,0 +1,55 @@
+main {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 20px;
+  background-color: rgb(209, 207, 207);
+}
+h1 {
+  text-align: center;
+  padding: 15px;
+  font-family: "Courier New", monospace;
+  background-color: rgb(209, 207, 207);
+  margin-bottom: 10px;
+}
+main .gameboard {
+  display: grid;
+  grid-template-columns: repeat(18, 1fr);
+  grid-template-rows: repeat(18, 1fr);
+  width: 400px;
+  height: 400px;
+  background-color: green;
+  border: 3px solid black;
+}
+main .information {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 10px;
+  font-family: "Courier New", monospace;
+  font-weight: bold;
+  border: 10px;
+}
+
+button {
+  padding: 8px 16px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: "Courier New", monospace;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+body {
+  font-family: "Courier New", monospace;
+  background-color: rgb(209, 207, 207);
+  padding: 20px;
+}
